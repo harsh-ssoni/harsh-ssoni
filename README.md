@@ -23,7 +23,7 @@
 <br/>
 
 <!-- Animated typing — no emojis, clean terminal lines -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=Building+AI+systems+that+think%2C+scale+%26+ship;LLMs+%C2%B7+RAG+Pipelines+%C2%B7+Agentic+AI+%C2%B7+MLOps;Healix+%C2%B7+Abilify+%C2%B7+TripQuest+—+Shipping+at+scale;1500%2B+DSA+Problems+%C2%B7+3%2B+Years+of+Engineering)](https://github.com/Harsh-s7-hub)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=Building+AI+systems+that+think%2C+scale+%26+ship;LLMs+%C2%B7+RAG+Pipelines+%C2%B7+Agentic+AI+%C2%B7+MLOps;Healix+%C2%B7+Abilify+%C2%B7+TripQuest+—+Shipping+at+scale;1500%2B+DSA+Problems+%C2%B7+3%2B+Years+of+Engineering)](https://github.com/harsh-ssoni)
 
 <br/>
 
@@ -37,11 +37,11 @@
 <br/><br/>
 
 <!-- Social links -->
-[![GitHub](https://img.shields.io/badge/GitHub-Harsh--s7--hub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/Harsh-s7-hub)
+[![GitHub](https://img.shields.io/badge/GitHub-Harsh--s7--hub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/harsh-ssoni)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Now-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/harsh-soni-b581422aa/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-50%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black&labelColor=1a1a1a)](https://leetcode.com/u/smnNtBbYCN/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-50%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black&labelColor=1a1a1a)](https://leetcode.com/u/harshssoni/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Competitive-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=1a1a1a)](https://codeforces.com/profile/harsh.soni.23cse)
-[![Views](https://komarev.com/ghpvc/?username=Harsh-s7-hub&style=flat-square&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/Harsh-s7-hub)
+[![Views](https://komarev.com/ghpvc/?username=harsh-ssoni&style=flat-square&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/harsh-ssoni)
 
 <br/>
 
@@ -120,31 +120,31 @@ while (alive) {
 
 <div align="center">
 
-<a href="https://github.com/Harsh-s7-hub">
+<a href="https://github.com/harsh-ssoni">
   <img height="180em" src="https://avatars.githubusercontent.com/u/241245352?s=400&u=2d6d4d51b9c0690143e3a559f3ad2acf0258354e&v=4" style="border-radius:50%" />
 </a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Harsh-s7-hub&theme=dark&hide_border=true&background=050d1a&stroke=00d4ff&ring=7c3aed&fire=ff6b35&currStreakLabel=00d4ff&sideLabels=8b949e&dates=8b949e&border_radius=16&mode=weekly&card_width=700" height="180" />
+<img src="https://streak-stats.demolab.com?user=harsh-ssoni&theme=dark&hide_border=true&background=050d1a&stroke=00d4ff&ring=7c3aed&fire=ff6b35&currStreakLabel=00d4ff&sideLabels=8b949e&dates=8b949e&border_radius=16&mode=weekly&card_width=700" height="180" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh-s7-hub&theme=react-dark&bg_color=050d1a&color=00d4ff&line=7c3aed&point=00d4ff&hide_border=true&area=true&area_color=00d4ff&border_radius=16&custom_title=Commit%20Activity%20Graph%20—%20Consistency%20is%20a%20Superpower" width="99%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-ssoni&theme=react-dark&bg_color=050d1a&color=00d4ff&line=7c3aed&point=00d4ff&hide_border=true&area=true&area_color=00d4ff&border_radius=16&custom_title=Commit%20Activity%20Graph%20—%20Consistency%20is%20a%20Superpower" width="99%" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harsh-s7-hub&theme=2077" width="98%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harsh-ssoni&theme=2077" width="98%" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Harsh-s7-hub&theme=2077" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Harsh-s7-hub&theme=2077" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Harsh-s7-hub&theme=2077&utcOffset=5.5" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harsh-ssoni&theme=2077" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harsh-ssoni&theme=2077" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harsh-ssoni&theme=2077&utcOffset=5.5" width="32%" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Harsh-s7-hub&theme=darkhub&no-frame=true&no-bg=true&column=8&margin-w=4&margin-h=4&rank=SSS,SS,S,AAA,AA,A,B,C" width="99%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=harsh-ssoni&theme=darkhub&no-frame=true&no-bg=true&column=8&margin-w=4&margin-h=4&rank=SSS,SS,S,AAA,AA,A,B,C" width="99%"/>
 
 </div>
 
@@ -161,9 +161,9 @@ while (alive) {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-s7-hub/Harsh-s7-hub/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harsh-s7-hub/Harsh-s7-hub/output/github-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Harsh-s7-hub/Harsh-s7-hub/output/github-snake-dark.svg" width="98%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh-ssoni/harsh-ssoni/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsh-ssoni/harsh-ssoni/output/github-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/harsh-ssoni/harsh-ssoni/output/github-snake-dark.svg" width="98%" />
 </picture>
 
 </div>
@@ -543,7 +543,7 @@ const HARSH_SONI = {
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-soni-b581422aa/)
 &nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harsh-s7-hub)
+[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-ssoni)
 
 <br/><br/>
 
@@ -583,7 +583,7 @@ const HARSH_SONI = {
 ║        - uses: actions/checkout@v3                                     ║
 ║        - uses: Platane/snk@v3                                          ║
 ║          with:                                                         ║
-║            github_user_name: Harsh-s7-hub                             ║
+║            github_user_name: harsh-ssoni                             ║
 ║            outputs: |                                                  ║
 ║              dist/github-snake.svg                                     ║
 ║              dist/github-snake-dark.svg?palette=github-dark            ║
@@ -595,7 +595,7 @@ const HARSH_SONI = {
 ║            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                  ║
 ╠══════════════════════════════════════════════════════════════════════════╣
 ║  CHECKLIST                                                             ║
-║  [ ] Repo name must match exactly: Harsh-s7-hub/Harsh-s7-hub          ║
+║  [ ] Repo name must match exactly: harsh-ssoni/harsh-ssoni          ║
 ║  [ ] Run snake.yml workflow once manually to bootstrap the SVG        ║
 ║  [ ] Update LeetCode badge count regularly                            ║
 ║  [ ] Add repo links to project cards once repos go public             ║
