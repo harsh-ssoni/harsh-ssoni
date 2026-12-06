@@ -38,7 +38,7 @@
 
 <!-- Social links -->
 [![GitHub](https://img.shields.io/badge/GitHub-Harsh--s7--hub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://github.com/harsh-ssoni)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Now-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/harsh-soni-b581422aa/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Now-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/harshssoni/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-50%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black&labelColor=1a1a1a)](https://leetcode.com/u/harshssoni/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Competitive-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=1a1a1a)](https://codeforces.com/profile/harsh.soni.23cse)
 [![Views](https://komarev.com/ghpvc/?username=harsh-ssoni&style=flat-square&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/harsh-ssoni)
@@ -541,7 +541,7 @@ const HARSH_SONI = {
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-soni-b581422aa/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshssoni/)
 &nbsp;&nbsp;
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-ssoni)
 
